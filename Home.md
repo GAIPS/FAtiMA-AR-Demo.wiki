@@ -1,8 +1,14 @@
 Welcome to the FAtiMA-AR-Demo wiki!
 
-This application was developed to work with Unity, Hololens 2 (Mixed Reality Toolkit) and FAtiMA-Toolkit.
+This application was developed using the Unity Game Engine and it is meant to be used by Microsoft's Hololens 2 (Mixed Reality Toolkit) Augmented Reality Glasses. Within the game, players interact with a virtual character that is powered by FAtiMA Toolkit
 
-The game is was developed in Unity which then connects to a server that is deployed by FAtiMA-Toolkit.
+Thus, in order to use the code within this repository you need 3 major things:
+ - Unity --> https://unity.com/download
+ - Visual Studio --> https://visualstudio.microsoft.com/vs/unity-tools/
+ - Mixed Reality Toolkit --> https://learn.microsoft.com/en-us/windows/mixed-reality/mrtk-unity/mrtk2/?view=mrtkunity-2022-05
+ - FAtiMA-Toolkit --> https://fatima-toolkit.eu/home/get-started/
+
+It should be noted that using Unity's installer it should be possible to install Visual Studio and MRTK directly. 
 
 An example of this application is available here: https://drive.google.com/file/d/1J_QFsS-EQokwft43CK3ax_J9H7rL0_Bp/view?usp=sharing
 
