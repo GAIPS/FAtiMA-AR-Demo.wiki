@@ -12,3 +12,5 @@ As you can see, the tutorial is focused on 3 different steps:
  - Creating a MRTK Unity Project with the correct settings
  - Building the application for an Augmented Reality Platform using Unity
  - Deploying the built game to the desired Platform using Visual Studio
+
+Hopefully, if you import the code present in this repository you will only need to be concerned with the final step. 
